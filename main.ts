@@ -1,4 +1,4 @@
-const fs = require('fs');
+const fs=require('fs');
 const i = process.env.MAKEFUN_INPUT_DIR || '/input';
 const o = process.env.MAKEFUN_OUTPUT_DIR || '/output';
 const f = fs.readdirSync(i)[0];
